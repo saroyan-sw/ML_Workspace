@@ -1,0 +1,12 @@
+*.npy
+*.json
+*.jpg
+*.png
+*.pth
+*.html
+*.pkl
+*.txt
+venv/
+*.pyc
+.obsidian/
+events.out.tfevents.*
