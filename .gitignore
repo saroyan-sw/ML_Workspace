@@ -10,3 +10,4 @@ venv/
 *.pyc
 .obsidian/
 events.out.tfevents.*
+**/data/
