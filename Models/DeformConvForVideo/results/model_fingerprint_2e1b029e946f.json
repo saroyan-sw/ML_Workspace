@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-08-22T19:06:39.148328",
+  "class_names": [
+    "Car",
+    "Human",
+    "Noise"
+  ],
+  "model_config": {}
+}

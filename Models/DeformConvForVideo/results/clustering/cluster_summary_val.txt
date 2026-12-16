@@ -1,0 +1,21 @@
+=== Clustering Summary for val ===
+Method: kmeans
+Clusters found: 2
+Total samples: 24
+Silhouette Score: 0.350
+
+=== Cluster Details ===
+
+Cluster 0:
+  Size: 23 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.723
+  Dominant error: Human -> Car (12 samples)
+  Confidence range: 0.496 - 0.964
+
+Cluster 1:
+  Size: 1 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.801
+  Dominant error: Human -> Car (1 samples)
+  Confidence range: 0.801 - 0.801

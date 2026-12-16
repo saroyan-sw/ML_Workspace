@@ -1,0 +1,34 @@
+=== CLUSTER 0 ANALYSIS REPORT
+Generated: 2025-08-22 19:06:52
+
+== BASIC STATISTICS ==
+Cluster Size: 23 samples
+Average Confidence: 0.723
+Confidence Range: 0.496 - 0.964
+
+== ERROR PATERNS ==
+Dominant Error Pattern: Human -> Car (12 samples)
+All Error Patterns:
+  Noise -> Car: 4 samples (17.4%)
+  Car -> Human: 4 samples (17.4%)
+  Human -> Car: 12 samples (52.2%)
+  Car -> Noise: 3 samples (13.0%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  Human: 12 samples (52.2%)
+  Car: 7 samples (30.4%)
+  Noise: 4 samples (17.4%)
+Predicted Class Distribution:
+  Noise: 3 samples (13.0%)
+  Car: 16 samples (69.6%)
+  Human: 4 samples (17.4%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.723
+Std Dev: 0.146
+Median: 0.739
+Q25: 0.625
+Q75: 0.840
+
+== RECOMMENDATIONS ==

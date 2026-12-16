@@ -1,0 +1,29 @@
+{
+  "cluster_id": "3",
+  "size": 1,
+  "error_patterns": {
+    "Noise -> Car": 1
+  },
+  "dominant_error_patterns": [
+    "Noise -> Car",
+    1
+  ],
+  "true_class_distribution": {
+    "Noise": 1
+  },
+  "pred_class_distribution": {
+    "Car": 1
+  },
+  "confidence_statistics": {
+    "mean": "0.60600597",
+    "std": "0.0",
+    "min": "0.60600597",
+    "max": "0.60600597",
+    "median": "0.60600597",
+    "q25": "0.60600597",
+    "q75": "0.60600597"
+  },
+  "most_common_true_class": "Noise",
+  "most_common_pred_class": "Car",
+  "avg_confidences": "0.60600597"
+}

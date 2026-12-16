@@ -1,0 +1,28 @@
+=== CLUSTER 5 ANALYSIS REPORT
+Generated: 2025-08-22 16:29:15
+
+== BASIC STATISTICS ==
+Cluster Size: 1 samples
+Average Confidence: 0.940
+Confidence Range: 0.940 - 0.940
+
+== ERROR PATERNS ==
+Dominant Error Pattern: Car -> Noise (1 samples)
+All Error Patterns:
+  Car -> Noise: 1 samples (100.0%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  Car: 1 samples (100.0%)
+Predicted Class Distribution:
+  Noise: 1 samples (100.0%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.940
+Std Dev: 0.000
+Median: 0.940
+Q25: 0.940
+Q75: 0.940
+
+== RECOMMENDATIONS ==
+- Single error pattern - systematic misclassification detected

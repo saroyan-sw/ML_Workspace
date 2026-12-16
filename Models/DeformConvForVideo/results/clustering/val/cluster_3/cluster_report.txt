@@ -1,0 +1,28 @@
+=== CLUSTER 3 ANALYSIS REPORT
+Generated: 2025-08-22 16:29:15
+
+== BASIC STATISTICS ==
+Cluster Size: 1 samples
+Average Confidence: 0.606
+Confidence Range: 0.606 - 0.606
+
+== ERROR PATERNS ==
+Dominant Error Pattern: Noise -> Car (1 samples)
+All Error Patterns:
+  Noise -> Car: 1 samples (100.0%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  Noise: 1 samples (100.0%)
+Predicted Class Distribution:
+  Car: 1 samples (100.0%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.606
+Std Dev: 0.000
+Median: 0.606
+Q25: 0.606
+Q75: 0.606
+
+== RECOMMENDATIONS ==
+- Single error pattern - systematic misclassification detected

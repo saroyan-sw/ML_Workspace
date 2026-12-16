@@ -1,0 +1,21 @@
+=== Clustering Summary for test ===
+Method: kmeans
+Clusters found: 2
+Total samples: 28
+Silhouette Score: 0.272
+
+=== Cluster Details ===
+
+Cluster 0:
+  Size: 27 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.706
+  Dominant error: Human -> Car (15 samples)
+  Confidence range: 0.437 - 0.964
+
+Cluster 1:
+  Size: 1 samples
+  Error pattern: Noise -> Car
+  Average confidence: 0.505
+  Dominant error: Noise -> Car (1 samples)
+  Confidence range: 0.505 - 0.505

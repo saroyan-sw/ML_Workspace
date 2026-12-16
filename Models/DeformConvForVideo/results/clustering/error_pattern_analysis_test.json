@@ -1,0 +1,56 @@
+{
+  "0": {
+    "error_patterns": {
+      "Human -> Car": 15,
+      "Car -> Human": 3,
+      "Car -> Noise": 3,
+      "Noise -> Car": 5,
+      "Noise -> Human": 1
+    },
+    "confidence_stats": {
+      "mean": "0.70592934",
+      "std": "0.12934037",
+      "min": "0.43679672",
+      "max": "0.9638822",
+      "median": "0.6947649"
+    },
+    "true_class_distribution": {
+      "Human": 15,
+      "Car": 6,
+      "Noise": 6
+    },
+    "pred_class_distribution": {
+      "Car": 20,
+      "Human": 4,
+      "Noise": 3
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      15
+    ],
+    "cluster_size": 27
+  },
+  "1": {
+    "error_patterns": {
+      "Noise -> Car": 1
+    },
+    "confidence_stats": {
+      "mean": "0.50463593",
+      "std": "0.0",
+      "min": "0.50463593",
+      "max": "0.50463593",
+      "median": "0.50463593"
+    },
+    "true_class_distribution": {
+      "Noise": 1
+    },
+    "pred_class_distribution": {
+      "Car": 1
+    },
+    "dominant_error_pattern": [
+      "Noise -> Car",
+      1
+    ],
+    "cluster_size": 1
+  }
+}

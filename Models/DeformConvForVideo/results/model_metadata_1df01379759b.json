@@ -1,0 +1,38 @@
+{
+  "model_fingerprint": "1df01379759b",
+  "timestamp": "2025-08-22T16:29:10.821305",
+  "model_config": {},
+  "class_names": [
+    "Car",
+    "Human",
+    "Noise"
+  ],
+  "is_video": true,
+  "training_history": null,
+  "model_architechture": "VideoResNet(\n  (stem): BasicStem(\n    (conv1): Conv3d(3, 10, kernel_size=(1, 7, 7), stride=(1, 2, 2), padding=(0, 3, 3), bias=False)\n    (bn1): BatchNorm3d(10, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n    (relu): ReLU(inplace=True)\n    (maxpool): MaxPool3d(kernel_size=(1, 3, 3), stride=(1, 2, 2), padding=(0, 1, 1), dilation=1, ceil_mode=False)\n  )\n  (layers): ModuleList(\n    (0): Sequential(\n      (0): VideoInformedLSTMDeformableBlockV1(\n        (offset_conv): LSTM(10, 18, batch_first=True)\n        (temp_conv_for_offsets): Conv3d(18, 18, kernel_size=(3, 3, 3), stride=(1, 1, 1), padding=(3, 1, 1))\n        (deform_conv1): ExtendedDeformConv2d(10, 11, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n        (relu): ReLU()\n        (bn1): BatchNorm3d(11, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (temp_conv1): Conv3d(11, 12, kernel_size=(3, 1, 1), stride=(1, 1, 1), padding=(1, 0, 0))\n        (bn2): BatchNorm3d(12, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (downsample): Sequential(\n          (0): Conv3d(10, 12, kernel_size=(1, 1, 1), stride=(1, 1, 1), bias=False)\n          (1): BatchNorm3d(12, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        )\n      )\n    )\n    (1): Sequential(\n      (0): VideoInformedLSTMDeformableBlockV1(\n        (offset_conv): LSTM(12, 18, batch_first=True)\n        (temp_conv_for_offsets): Conv3d(18, 18, kernel_size=(3, 3, 3), stride=(1, 1, 1), padding=(3, 1, 1))\n        (deform_conv1): ExtendedDeformConv2d(12, 18, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n        (relu): ReLU()\n        (bn1): BatchNorm3d(18, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (temp_conv1): Conv3d(18, 24, kernel_size=(3, 1, 1), stride=(1, 1, 1), padding=(1, 0, 0))\n        (bn2): BatchNorm3d(24, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (downsample): Sequential(\n          (0): Conv3d(12, 24, kernel_size=(1, 1, 1), stride=(1, 1, 1), bias=False)\n          (1): BatchNorm3d(24, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        )\n      )\n    )\n    (2): Sequential(\n      (0): VideoInformedLSTMDeformableBlockV1(\n        (offset_conv): LSTM(24, 18, batch_first=True)\n        (temp_conv_for_offsets): Conv3d(18, 18, kernel_size=(3, 3, 3), stride=(1, 1, 1), padding=(3, 1, 1))\n        (deform_conv1): ExtendedDeformConv2d(24, 36, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n        (relu): ReLU()\n        (bn1): BatchNorm3d(36, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (temp_conv1): Conv3d(36, 48, kernel_size=(3, 1, 1), stride=(1, 1, 1), padding=(1, 0, 0))\n        (bn2): BatchNorm3d(48, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (downsample): Sequential(\n          (0): Conv3d(24, 48, kernel_size=(1, 1, 1), stride=(1, 1, 1), bias=False)\n          (1): BatchNorm3d(48, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        )\n      )\n    )\n    (3): Sequential(\n      (0): VideoInformedLSTMDeformableBlockV1(\n        (offset_conv): LSTM(48, 18, batch_first=True)\n        (temp_conv_for_offsets): Conv3d(18, 18, kernel_size=(3, 3, 3), stride=(1, 1, 1), padding=(3, 1, 1))\n        (deform_conv1): ExtendedDeformConv2d(48, 72, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n        (relu): ReLU()\n        (bn1): BatchNorm3d(72, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (temp_conv1): Conv3d(72, 96, kernel_size=(3, 1, 1), stride=(1, 1, 1), padding=(1, 0, 0))\n        (bn2): BatchNorm3d(96, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        (downsample): Sequential(\n          (0): Conv3d(48, 96, kernel_size=(1, 1, 1), stride=(1, 1, 1), bias=False)\n          (1): BatchNorm3d(96, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n        )\n      )\n    )\n  )\n  (avgpool): AdaptiveAvgPool3d(output_size=(1, 1, 1))\n  (fc): Linear(in_features=96, out_features=3, bias=True)\n)",
+  "total_parameters": 126278,
+  "trainable_parameters": 126278,
+  "results_summary": {
+    "train": {
+      "overall_accuracy": 90.74299634591961,
+      "macro_auc": 0.9801465645026056,
+      "micro_auc": 0.9829283381871429,
+      "total_samples": 821,
+      "num_misclassified": 50
+    },
+    "val": {
+      "overall_accuracy": 86.44067796610169,
+      "macro_auc": 0.9656981971810423,
+      "micro_auc": 0.9718312106993521,
+      "total_samples": 177,
+      "num_misclassified": 24
+    },
+    "test": {
+      "overall_accuracy": 85.79545454545455,
+      "macro_auc": 0.9641688434143126,
+      "micro_auc": 0.9690566890495868,
+      "total_samples": 176,
+      "num_misclassified": 25
+    }
+  }
+}
