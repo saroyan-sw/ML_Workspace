@@ -1,0 +1,3 @@
+[submodule "receipt-understanding-pipeline"]
+	path = receipt-understanding-pipeline
+	url = https://github.com/saroyan-sw/Interview_Project.git
