@@ -1,0 +1,17 @@
+{
+  "sample_idx": 80,
+  "true_label": "0",
+  "true_class": 0,
+  "pred_label": "1",
+  "pred_class": 1,
+  "confidence": "0.57170993",
+  "all_probabilities": [
+    0.39786458015441895,
+    0.571709930896759,
+    0.030425546690821648
+  ],
+  "gif_file": "misclassified_test_80_was_0_pred_1.npy.gif",
+  "data_file": "misclassified_test_80_was_0_pred_1.npy",
+  "cluster_id": 0,
+  "cluster_assignment_timestamp": "2025-08-11T15:53:07.371183"
+}

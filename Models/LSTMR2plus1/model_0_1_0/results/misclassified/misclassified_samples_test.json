@@ -1,0 +1,512 @@
+[
+  {
+    "sample_idx": 3,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.7755624",
+    "all_probabilities": [
+      0.2234574258327484,
+      0.0009801301639527082,
+      0.7755624055862427
+    ],
+    "gif_file": "misclassified_test_3_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_3_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 7,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.8981383",
+    "all_probabilities": [
+      0.10073699802160263,
+      0.0011247823713347316,
+      0.8981382846832275
+    ],
+    "gif_file": "misclassified_test_7_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_7_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 20,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.7158103",
+    "all_probabilities": [
+      0.7158102989196777,
+      0.26313316822052,
+      0.021056530997157097
+    ],
+    "gif_file": "misclassified_test_20_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_20_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 24,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.91571593",
+    "all_probabilities": [
+      0.08345536142587662,
+      0.0008287075906991959,
+      0.9157159328460693
+    ],
+    "gif_file": "misclassified_test_24_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_24_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 28,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.82974935",
+    "all_probabilities": [
+      0.1691347360610962,
+      0.0011159604182466865,
+      0.829749345779419
+    ],
+    "gif_file": "misclassified_test_28_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_28_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 29,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.58883905",
+    "all_probabilities": [
+      0.588839054107666,
+      0.18692417442798615,
+      0.22423671185970306
+    ],
+    "gif_file": "misclassified_test_29_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_29_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 35,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.61746997",
+    "all_probabilities": [
+      0.3808412253856659,
+      0.001688814372755587,
+      0.6174699664115906
+    ],
+    "gif_file": "misclassified_test_35_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_35_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 39,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.5622934",
+    "all_probabilities": [
+      0.4308601915836334,
+      0.006846396252512932,
+      0.5622934103012085
+    ],
+    "gif_file": "misclassified_test_39_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_39_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 41,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.7201439",
+    "all_probabilities": [
+      0.7201439142227173,
+      0.27701663970947266,
+      0.0028394274413585663
+    ],
+    "gif_file": "misclassified_test_41_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_41_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 45,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.96825224",
+    "all_probabilities": [
+      0.031054383143782616,
+      0.0006933456752449274,
+      0.9682522416114807
+    ],
+    "gif_file": "misclassified_test_45_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_45_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 47,
+    "true_label": "2",
+    "true_class": 2,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.50487626",
+    "all_probabilities": [
+      0.5048762559890747,
+      0.027242187410593033,
+      0.46788153052330017
+    ],
+    "gif_file": "misclassified_test_47_was_2_pred_0.npy.gif",
+    "data_file": "misclassified_test_47_was_2_pred_0.npy"
+  },
+  {
+    "sample_idx": 53,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.8800853",
+    "all_probabilities": [
+      0.11852668970823288,
+      0.001388021046295762,
+      0.880085289478302
+    ],
+    "gif_file": "misclassified_test_53_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_53_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 63,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.46260592",
+    "all_probabilities": [
+      0.46260592341423035,
+      0.3676527738571167,
+      0.16974136233329773
+    ],
+    "gif_file": "misclassified_test_63_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_63_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 69,
+    "true_label": "2",
+    "true_class": 2,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.426915",
+    "all_probabilities": [
+      0.4269149899482727,
+      0.31567689776420593,
+      0.25740814208984375
+    ],
+    "gif_file": "misclassified_test_69_was_2_pred_0.npy.gif",
+    "data_file": "misclassified_test_69_was_2_pred_0.npy"
+  },
+  {
+    "sample_idx": 78,
+    "true_label": "2",
+    "true_class": 2,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.9394731",
+    "all_probabilities": [
+      0.9394730925559998,
+      0.011926821433007717,
+      0.04860004782676697
+    ],
+    "gif_file": "misclassified_test_78_was_2_pred_0.npy.gif",
+    "data_file": "misclassified_test_78_was_2_pred_0.npy"
+  },
+  {
+    "sample_idx": 80,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "1",
+    "pred_class": 1,
+    "confidence": "0.57170993",
+    "all_probabilities": [
+      0.39786458015441895,
+      0.571709930896759,
+      0.030425546690821648
+    ],
+    "gif_file": "misclassified_test_80_was_0_pred_1.npy.gif",
+    "data_file": "misclassified_test_80_was_0_pred_1.npy"
+  },
+  {
+    "sample_idx": 81,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.61456776",
+    "all_probabilities": [
+      0.38128232955932617,
+      0.004149944521486759,
+      0.614567756652832
+    ],
+    "gif_file": "misclassified_test_81_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_81_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 98,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.43393633",
+    "all_probabilities": [
+      0.43393632769584656,
+      0.4066561460494995,
+      0.15940755605697632
+    ],
+    "gif_file": "misclassified_test_98_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_98_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 108,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.5361592",
+    "all_probabilities": [
+      0.5361592173576355,
+      0.3777273893356323,
+      0.08611343801021576
+    ],
+    "gif_file": "misclassified_test_108_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_108_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 110,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.95987374",
+    "all_probabilities": [
+      0.04002833738923073,
+      9.792610217118636e-05,
+      0.9598737359046936
+    ],
+    "gif_file": "misclassified_test_110_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_110_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 115,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.5339064",
+    "all_probabilities": [
+      0.5339064002037048,
+      0.4300517737865448,
+      0.03604183346033096
+    ],
+    "gif_file": "misclassified_test_115_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_115_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 118,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.86891997",
+    "all_probabilities": [
+      0.8689199686050415,
+      0.12963595986366272,
+      0.001444091321900487
+    ],
+    "gif_file": "misclassified_test_118_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_118_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 122,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.7299096",
+    "all_probabilities": [
+      0.7299095988273621,
+      0.2660202383995056,
+      0.004070136230438948
+    ],
+    "gif_file": "misclassified_test_122_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_122_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 125,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.5102367",
+    "all_probabilities": [
+      0.5102366805076599,
+      0.3792685866355896,
+      0.1104947179555893
+    ],
+    "gif_file": "misclassified_test_125_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_125_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 126,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.843705",
+    "all_probabilities": [
+      0.8437049984931946,
+      0.12084726989269257,
+      0.035447753965854645
+    ],
+    "gif_file": "misclassified_test_126_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_126_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 149,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.6853659",
+    "all_probabilities": [
+      0.6853659152984619,
+      0.27738502621650696,
+      0.037249065935611725
+    ],
+    "gif_file": "misclassified_test_149_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_149_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 151,
+    "true_label": "2",
+    "true_class": 2,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.5173389",
+    "all_probabilities": [
+      0.5173388719558716,
+      0.23735971748828888,
+      0.24530142545700073
+    ],
+    "gif_file": "misclassified_test_151_was_2_pred_0.npy.gif",
+    "data_file": "misclassified_test_151_was_2_pred_0.npy"
+  },
+  {
+    "sample_idx": 154,
+    "true_label": "2",
+    "true_class": 2,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.630764",
+    "all_probabilities": [
+      0.6307640075683594,
+      0.04602387547492981,
+      0.3232121467590332
+    ],
+    "gif_file": "misclassified_test_154_was_2_pred_0.npy.gif",
+    "data_file": "misclassified_test_154_was_2_pred_0.npy"
+  },
+  {
+    "sample_idx": 160,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.7490802",
+    "all_probabilities": [
+      0.7490801811218262,
+      0.2472517341375351,
+      0.003668038174510002
+    ],
+    "gif_file": "misclassified_test_160_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_160_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 164,
+    "true_label": "0",
+    "true_class": 0,
+    "pred_label": "2",
+    "pred_class": 2,
+    "confidence": "0.79931486",
+    "all_probabilities": [
+      0.1980595737695694,
+      0.0026256029959768057,
+      0.7993148565292358
+    ],
+    "gif_file": "misclassified_test_164_was_0_pred_2.npy.gif",
+    "data_file": "misclassified_test_164_was_0_pred_2.npy"
+  },
+  {
+    "sample_idx": 166,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.64169556",
+    "all_probabilities": [
+      0.6416955590248108,
+      0.3042241930961609,
+      0.0540802888572216
+    ],
+    "gif_file": "misclassified_test_166_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_166_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 168,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.62466264",
+    "all_probabilities": [
+      0.6246626377105713,
+      0.2835368514060974,
+      0.0918004959821701
+    ],
+    "gif_file": "misclassified_test_168_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_168_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 169,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.9254696",
+    "all_probabilities": [
+      0.9254695773124695,
+      0.07386370003223419,
+      0.0006667283596470952
+    ],
+    "gif_file": "misclassified_test_169_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_169_was_1_pred_0.npy"
+  },
+  {
+    "sample_idx": 175,
+    "true_label": "1",
+    "true_class": 1,
+    "pred_label": "0",
+    "pred_class": 0,
+    "confidence": "0.9437249",
+    "all_probabilities": [
+      0.9437248706817627,
+      0.053535401821136475,
+      0.002739756368100643
+    ],
+    "gif_file": "misclassified_test_175_was_1_pred_0.npy.gif",
+    "data_file": "misclassified_test_175_was_1_pred_0.npy"
+  }
+]

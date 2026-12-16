@@ -1,0 +1,17 @@
+{
+  "sample_idx": 382,
+  "true_label": "1",
+  "true_class": "Human",
+  "pred_label": "2",
+  "pred_class": "Noice",
+  "confidence": "0.69783247",
+  "all_probabilities": [
+    0.0019849196542054415,
+    0.300182580947876,
+    0.697832465171814
+  ],
+  "image_file": "misclassified_val_382_was_Human_pred_Noice.jpg",
+  "data_file": "misclassified_val_382_was_Human_pred_Noice.npy",
+  "cluster_id": 1,
+  "cluster_assignment_timestamp": "2025-07-30T15:39:56.127301"
+}

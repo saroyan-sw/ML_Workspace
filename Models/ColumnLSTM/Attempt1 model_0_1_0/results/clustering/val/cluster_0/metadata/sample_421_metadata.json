@@ -1,0 +1,17 @@
+{
+  "sample_idx": 421,
+  "true_label": "2",
+  "true_class": "Noice",
+  "pred_label": "0",
+  "pred_class": "Car",
+  "confidence": "0.8795282",
+  "all_probabilities": [
+    0.8795282244682312,
+    0.120099738240242,
+    0.0003720178792718798
+  ],
+  "image_file": "misclassified_val_421_was_Noice_pred_Car.jpg",
+  "data_file": "misclassified_val_421_was_Noice_pred_Car.npy",
+  "cluster_id": 0,
+  "cluster_assignment_timestamp": "2025-07-30T16:04:07.328939"
+}

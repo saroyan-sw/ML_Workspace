@@ -1,0 +1,1001 @@
+{
+  "dataset_name": "train",
+  "clustering_method": "kmeans",
+  "n_clusters_requested": 2,
+  "n_clusters_found": 2,
+  "n_samples": 50,
+  "features_shape": [
+    50,
+    1006
+  ],
+  "cluster_labels": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "cluster_analysis": {
+    "0": {
+      "size": 19,
+      "samples": [
+        {
+          "sample_idx": 21,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.4610995",
+          "all_probabilities": [
+            0.4610995054244995,
+            0.1906372606754303,
+            0.3482632637023926
+          ],
+          "gif_file": "misclassified_train_21_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_21_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 34,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.61575854",
+          "all_probabilities": [
+            0.6157585382461548,
+            0.2962401509284973,
+            0.0880013033747673
+          ],
+          "gif_file": "misclassified_train_34_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_34_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 55,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.5437355",
+          "all_probabilities": [
+            0.5437355041503906,
+            0.4028909504413605,
+            0.053373534232378006
+          ],
+          "gif_file": "misclassified_train_55_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_55_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 135,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.55357057",
+          "all_probabilities": [
+            0.553570568561554,
+            0.3644740879535675,
+            0.08195538818836212
+          ],
+          "gif_file": "misclassified_train_135_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_135_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 178,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.7280585",
+          "all_probabilities": [
+            0.7280585169792175,
+            0.2691709101200104,
+            0.0027705691754817963
+          ],
+          "gif_file": "misclassified_train_178_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_178_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 181,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.6616563",
+          "all_probabilities": [
+            0.6616563200950623,
+            0.11854766309261322,
+            0.21979603171348572
+          ],
+          "gif_file": "misclassified_train_181_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_181_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 192,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "1",
+          "pred_class": 1,
+          "confidence": "0.5305357",
+          "all_probabilities": [
+            0.46636781096458435,
+            0.5305356979370117,
+            0.003096501575782895
+          ],
+          "gif_file": "misclassified_train_192_was_0_pred_1.npy.gif",
+          "data_file": "misclassified_train_192_was_0_pred_1.npy"
+        },
+        {
+          "sample_idx": 226,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.5484059",
+          "all_probabilities": [
+            0.4499286413192749,
+            0.001665503135882318,
+            0.5484058856964111
+          ],
+          "gif_file": "misclassified_train_226_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_226_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 257,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.65180963",
+          "all_probabilities": [
+            0.6518096327781677,
+            0.18201643228530884,
+            0.16617393493652344
+          ],
+          "gif_file": "misclassified_train_257_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_257_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 260,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "1",
+          "pred_class": 1,
+          "confidence": "0.5290146",
+          "all_probabilities": [
+            0.39304259419441223,
+            0.5290145874023438,
+            0.07794281095266342
+          ],
+          "gif_file": "misclassified_train_260_was_0_pred_1.npy.gif",
+          "data_file": "misclassified_train_260_was_0_pred_1.npy"
+        },
+        {
+          "sample_idx": 286,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.74204075",
+          "all_probabilities": [
+            0.742040753364563,
+            0.020449282601475716,
+            0.23750993609428406
+          ],
+          "gif_file": "misclassified_train_286_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_286_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 287,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.50591505",
+          "all_probabilities": [
+            0.422076553106308,
+            0.072008416056633,
+            0.5059150457382202
+          ],
+          "gif_file": "misclassified_train_287_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_287_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 300,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.68264306",
+          "all_probabilities": [
+            0.6826430559158325,
+            0.24028703570365906,
+            0.07706990838050842
+          ],
+          "gif_file": "misclassified_train_300_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_300_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 304,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.7634664",
+          "all_probabilities": [
+            0.7634664177894592,
+            0.23251931369304657,
+            0.004014282487332821
+          ],
+          "gif_file": "misclassified_train_304_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_304_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 315,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.72399557",
+          "all_probabilities": [
+            0.27414950728416443,
+            0.0018549093510955572,
+            0.723995566368103
+          ],
+          "gif_file": "misclassified_train_315_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_315_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 334,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.7332764",
+          "all_probabilities": [
+            0.2641376554965973,
+            0.0025859803427010775,
+            0.7332764267921448
+          ],
+          "gif_file": "misclassified_train_334_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_334_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 355,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.69764453",
+          "all_probabilities": [
+            0.6976445317268372,
+            0.2964988052845001,
+            0.005856729112565517
+          ],
+          "gif_file": "misclassified_train_355_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_355_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 358,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.8550629",
+          "all_probabilities": [
+            0.8550629019737244,
+            0.14279407262802124,
+            0.002143007004633546
+          ],
+          "gif_file": "misclassified_train_358_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_358_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 374,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "1",
+          "pred_class": 1,
+          "confidence": "0.858815",
+          "all_probabilities": [
+            0.13953371345996857,
+            0.8588150143623352,
+            0.0016513181617483497
+          ],
+          "gif_file": "misclassified_train_374_was_0_pred_1.npy.gif",
+          "data_file": "misclassified_train_374_was_0_pred_1.npy"
+        }
+      ],
+      "true_classes": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "pred_classes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "confidences": [
+        "0.4610995",
+        "0.61575854",
+        "0.5437355",
+        "0.55357057",
+        "0.7280585",
+        "0.6616563",
+        "0.5305357",
+        "0.5484059",
+        "0.65180963",
+        "0.5290146",
+        "0.74204075",
+        "0.50591505",
+        "0.68264306",
+        "0.7634664",
+        "0.72399557",
+        "0.7332764",
+        "0.69764453",
+        "0.8550629",
+        "0.858815"
+      ],
+      "avg_confidence": "0.6519213",
+      "most_common_true_class": 1,
+      "most_common_pred_class": 0,
+      "error_pattern": "1 -> 0"
+    },
+    "1": {
+      "size": 31,
+      "samples": [
+        {
+          "sample_idx": 1,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.71887165",
+          "all_probabilities": [
+            0.7188716530799866,
+            0.27917689085006714,
+            0.001951493788510561
+          ],
+          "gif_file": "misclassified_train_1_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_1_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 9,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.63697004",
+          "all_probabilities": [
+            0.636970043182373,
+            0.35986265540122986,
+            0.003167279064655304
+          ],
+          "gif_file": "misclassified_train_9_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_9_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 18,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.45263448",
+          "all_probabilities": [
+            0.4526344835758209,
+            0.13787508010864258,
+            0.4094904363155365
+          ],
+          "gif_file": "misclassified_train_18_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_18_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 44,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.6815284",
+          "all_probabilities": [
+            0.6815283894538879,
+            0.28853005170822144,
+            0.029941542074084282
+          ],
+          "gif_file": "misclassified_train_44_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_44_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 52,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "1",
+          "pred_class": 1,
+          "confidence": "0.93328226",
+          "all_probabilities": [
+            0.06591236591339111,
+            0.9332822561264038,
+            0.0008053167839534581
+          ],
+          "gif_file": "misclassified_train_52_was_0_pred_1.npy.gif",
+          "data_file": "misclassified_train_52_was_0_pred_1.npy"
+        },
+        {
+          "sample_idx": 59,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.7399374",
+          "all_probabilities": [
+            0.739937424659729,
+            0.25475984811782837,
+            0.0053026434034109116
+          ],
+          "gif_file": "misclassified_train_59_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_59_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 70,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.6994881",
+          "all_probabilities": [
+            0.69948810338974,
+            0.27309706807136536,
+            0.027414841577410698
+          ],
+          "gif_file": "misclassified_train_70_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_70_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 102,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.61040276",
+          "all_probabilities": [
+            0.6104027628898621,
+            0.27828654646873474,
+            0.1113106831908226
+          ],
+          "gif_file": "misclassified_train_102_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_102_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 103,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.59849834",
+          "all_probabilities": [
+            0.5984983444213867,
+            0.3974244296550751,
+            0.00407726876437664
+          ],
+          "gif_file": "misclassified_train_103_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_103_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 104,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.66096675",
+          "all_probabilities": [
+            0.3384023904800415,
+            0.0006308471201919019,
+            0.6609667539596558
+          ],
+          "gif_file": "misclassified_train_104_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_104_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 140,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.8510426",
+          "all_probabilities": [
+            0.14882488548755646,
+            0.0001325178745901212,
+            0.851042628288269
+          ],
+          "gif_file": "misclassified_train_140_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_140_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 141,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.48786646",
+          "all_probabilities": [
+            0.48786646127700806,
+            0.4016432762145996,
+            0.11049030721187592
+          ],
+          "gif_file": "misclassified_train_141_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_141_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 168,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.87347376",
+          "all_probabilities": [
+            0.10513322800397873,
+            0.021393047645688057,
+            0.8734737634658813
+          ],
+          "gif_file": "misclassified_train_168_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_168_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 170,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.743466",
+          "all_probabilities": [
+            0.7434660196304321,
+            0.19384309649467468,
+            0.06269089132547379
+          ],
+          "gif_file": "misclassified_train_170_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_170_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 171,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.64671147",
+          "all_probabilities": [
+            0.6467114686965942,
+            0.19594742357730865,
+            0.15734116733074188
+          ],
+          "gif_file": "misclassified_train_171_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_171_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 174,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.8341432",
+          "all_probabilities": [
+            0.1393316388130188,
+            0.026525205001235008,
+            0.8341432213783264
+          ],
+          "gif_file": "misclassified_train_174_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_174_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 176,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.9035387",
+          "all_probabilities": [
+            0.08398864418268204,
+            0.012472675181925297,
+            0.903538703918457
+          ],
+          "gif_file": "misclassified_train_176_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_176_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 185,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.6070178",
+          "all_probabilities": [
+            0.6070178151130676,
+            0.3148910403251648,
+            0.07809113711118698
+          ],
+          "gif_file": "misclassified_train_185_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_185_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 214,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.58666646",
+          "all_probabilities": [
+            0.586666464805603,
+            0.37520894408226013,
+            0.03812464326620102
+          ],
+          "gif_file": "misclassified_train_214_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_214_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 228,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.38307792",
+          "all_probabilities": [
+            0.3830779194831848,
+            0.2809600830078125,
+            0.3359620273113251
+          ],
+          "gif_file": "misclassified_train_228_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_228_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 249,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.7019807",
+          "all_probabilities": [
+            0.701980710029602,
+            0.006874846760183573,
+            0.2911444306373596
+          ],
+          "gif_file": "misclassified_train_249_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_249_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 262,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.55515844",
+          "all_probabilities": [
+            0.5551584362983704,
+            0.2832726538181305,
+            0.16156898438930511
+          ],
+          "gif_file": "misclassified_train_262_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_262_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 278,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "1",
+          "pred_class": 1,
+          "confidence": "0.4422534",
+          "all_probabilities": [
+            0.3389126658439636,
+            0.4422534108161926,
+            0.21883387863636017
+          ],
+          "gif_file": "misclassified_train_278_was_2_pred_1.npy.gif",
+          "data_file": "misclassified_train_278_was_2_pred_1.npy"
+        },
+        {
+          "sample_idx": 302,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.65846527",
+          "all_probabilities": [
+            0.6584652662277222,
+            0.1710083782672882,
+            0.170526385307312
+          ],
+          "gif_file": "misclassified_train_302_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_302_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 321,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.7941613",
+          "all_probabilities": [
+            0.794161319732666,
+            0.09625173360109329,
+            0.10958684235811234
+          ],
+          "gif_file": "misclassified_train_321_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_321_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 336,
+          "true_label": "2",
+          "true_class": 2,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.63156796",
+          "all_probabilities": [
+            0.6315679550170898,
+            0.056559592485427856,
+            0.3118724524974823
+          ],
+          "gif_file": "misclassified_train_336_was_2_pred_0.npy.gif",
+          "data_file": "misclassified_train_336_was_2_pred_0.npy"
+        },
+        {
+          "sample_idx": 360,
+          "true_label": "0",
+          "true_class": 0,
+          "pred_label": "2",
+          "pred_class": 2,
+          "confidence": "0.7688331",
+          "all_probabilities": [
+            0.17457911372184753,
+            0.056587811559438705,
+            0.7688331007957458
+          ],
+          "gif_file": "misclassified_train_360_was_0_pred_2.npy.gif",
+          "data_file": "misclassified_train_360_was_0_pred_2.npy"
+        },
+        {
+          "sample_idx": 365,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.5240158",
+          "all_probabilities": [
+            0.5240157842636108,
+            0.47365546226501465,
+            0.002328776754438877
+          ],
+          "gif_file": "misclassified_train_365_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_365_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 366,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.5097685",
+          "all_probabilities": [
+            0.5097684860229492,
+            0.3405541777610779,
+            0.1496773511171341
+          ],
+          "gif_file": "misclassified_train_366_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_366_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 398,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.5547139",
+          "all_probabilities": [
+            0.5547139048576355,
+            0.40125709772109985,
+            0.044029004871845245
+          ],
+          "gif_file": "misclassified_train_398_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_398_was_1_pred_0.npy"
+        },
+        {
+          "sample_idx": 405,
+          "true_label": "1",
+          "true_class": 1,
+          "pred_label": "0",
+          "pred_class": 0,
+          "confidence": "0.59247833",
+          "all_probabilities": [
+            0.592478334903717,
+            0.29936304688453674,
+            0.10815863311290741
+          ],
+          "gif_file": "misclassified_train_405_was_1_pred_0.npy.gif",
+          "data_file": "misclassified_train_405_was_1_pred_0.npy"
+        }
+      ],
+      "true_classes": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pred_classes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "confidences": [
+        "0.71887165",
+        "0.63697004",
+        "0.45263448",
+        "0.6815284",
+        "0.93328226",
+        "0.7399374",
+        "0.6994881",
+        "0.61040276",
+        "0.59849834",
+        "0.66096675",
+        "0.8510426",
+        "0.48786646",
+        "0.87347376",
+        "0.743466",
+        "0.64671147",
+        "0.8341432",
+        "0.9035387",
+        "0.6070178",
+        "0.58666646",
+        "0.38307792",
+        "0.7019807",
+        "0.55515844",
+        "0.4422534",
+        "0.65846527",
+        "0.7941613",
+        "0.63156796",
+        "0.7688331",
+        "0.5240158",
+        "0.5097685",
+        "0.5547139",
+        "0.59247833"
+      ],
+      "avg_confidence": "0.6575154",
+      "most_common_true_class": 1,
+      "most_common_pred_class": 0,
+      "error_pattern": "1 -> 0"
+    }
+  },
+  "metrics": {
+    "silhouette_score": "0.034015946",
+    "calinski_harabasz_score": "3.0864477",
+    "davies_bouldin_score": 3.691383477166682
+  },
+  "timestamp": "2025-08-11T15:53:01.895344"
+}

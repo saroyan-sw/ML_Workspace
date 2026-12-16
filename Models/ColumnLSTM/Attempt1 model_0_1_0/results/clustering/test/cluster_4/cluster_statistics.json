@@ -1,0 +1,34 @@
+{
+  "cluster_id": "4",
+  "size": 5,
+  "error_patterns": {
+    "Human -> Car": 3,
+    "Noice -> Car": 1,
+    "Car -> Human": 1
+  },
+  "dominant_error_patterns": [
+    "Human -> Car",
+    3
+  ],
+  "true_class_distribution": {
+    "Car": 1,
+    "Human": 3,
+    "Noice": 1
+  },
+  "pred_class_distribution": {
+    "Car": 4,
+    "Human": 1
+  },
+  "confidence_statistics": {
+    "mean": "0.90489674",
+    "std": "0.078440405",
+    "min": "0.80689126",
+    "max": "0.99915445",
+    "median": "0.8848636",
+    "q25": "0.84065956",
+    "q75": "0.9929147"
+  },
+  "most_common_true_class": "Human",
+  "most_common_pred_class": "Car",
+  "avg_confidences": "0.90489674"
+}

@@ -1,0 +1,34 @@
+{
+  "cluster_id": "1",
+  "size": 12,
+  "error_patterns": {
+    "0 -> 2": 8,
+    "1 -> 0": 3,
+    "2 -> 0": 1
+  },
+  "dominant_error_patterns": [
+    "0 -> 2",
+    8
+  ],
+  "true_class_distribution": {
+    "0": 8,
+    "1": 3,
+    "2": 1
+  },
+  "pred_class_distribution": {
+    "0": 4,
+    "2": 8
+  },
+  "confidence_statistics": {
+    "mean": "0.79737204",
+    "std": "0.12637147",
+    "min": "0.61456776",
+    "max": "0.96825224",
+    "median": "0.8145321",
+    "q25": "0.67171544",
+    "q75": "0.9049711"
+  },
+  "most_common_true_class": 0,
+  "most_common_pred_class": 2,
+  "avg_confidences": "0.79737204"
+}

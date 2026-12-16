@@ -1,0 +1,29 @@
+=== CLUSTER 4 ANALYSIS REPORT
+Generated: 2025-07-30 13:37:03
+
+== BASIC STATISTICS ==
+Cluster Size: 13 samples
+Average Confidence: 0.652
+Confidence Range: 0.506 - 0.744
+
+== ERROR PATERNS ==
+Dominant Error Pattern: Car -> Human (12 samples)
+All Error Patterns:
+  Car -> Human: 12 samples (92.3%)
+  Car -> Noice: 1 samples (7.7%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  Car: 13 samples (100.0%)
+Predicted Class Distribution:
+  Noice: 1 samples (7.7%)
+  Human: 12 samples (92.3%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.652
+Std Dev: 0.077
+Median: 0.689
+Q25: 0.625
+Q75: 0.709
+
+== RECOMMENDATIONS ==

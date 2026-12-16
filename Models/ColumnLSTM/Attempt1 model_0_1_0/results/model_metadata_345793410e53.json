@@ -1,0 +1,38 @@
+{
+  "model_fingerprint": "345793410e53",
+  "timestamp": "2025-07-30T11:18:08.230717",
+  "model_config": {},
+  "class_names": [
+    "Car",
+    "Human",
+    "Noice"
+  ],
+  "is_video": false,
+  "training_history": null,
+  "model_architechture": "Model(\n  (layer1): ColumnLSTM(\n    (lstm): LSTM(240, 45, batch_first=True)\n  )\n  (layer2): LSTM(45, 25, dropout=0.45)\n  (layer3): LSTM(25, 3, dropout=0.45)\n  (flatten): Flatten(start_dim=1, end_dim=-1)\n  (dropout): Dropout1d(p=0.2, inplace=False)\n  (fc): Linear(in_features=150, out_features=3, bias=True)\n)",
+  "total_parameters": 59673,
+  "trainable_parameters": 59673,
+  "results_summary": {
+    "train": {
+      "overall_accuracy": 96.253534401508,
+      "macro_auc": 0.9958932018228415,
+      "micro_auc": 0.9966892329449304,
+      "total_samples": 4244,
+      "num_misclassified": 50
+    },
+    "val": {
+      "overall_accuracy": 93.62637362637362,
+      "macro_auc": 0.9874092786644065,
+      "micro_auc": 0.9893931892283541,
+      "total_samples": 910,
+      "num_misclassified": 50
+    },
+    "test": {
+      "overall_accuracy": 93.17931793179318,
+      "macro_auc": 0.9868433023035108,
+      "micro_auc": 0.9893426086282995,
+      "total_samples": 909,
+      "num_misclassified": 50
+    }
+  }
+}

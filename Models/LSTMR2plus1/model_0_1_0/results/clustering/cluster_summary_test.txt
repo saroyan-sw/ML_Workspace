@@ -1,0 +1,21 @@
+=== Clustering Summary for test ===
+Method: kmeans
+Clusters found: 2
+Total samples: 34
+Silhouette Score: 0.010
+
+=== Cluster Details ===
+
+Cluster 0:
+  Size: 22 samples
+  Error pattern: 1 -> 0
+  Average confidence: 0.653
+  Dominant error: 1 -> 0 (14 samples)
+  Confidence range: 0.427 - 0.960
+
+Cluster 1:
+  Size: 12 samples
+  Error pattern: 0 -> 2
+  Average confidence: 0.797
+  Dominant error: 0 -> 2 (8 samples)
+  Confidence range: 0.615 - 0.968

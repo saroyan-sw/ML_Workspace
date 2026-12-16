@@ -1,0 +1,752 @@
+[
+  {
+    "sample_idx": 0,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.8054753",
+    "all_probabilities": [
+      0.8054752945899963,
+      0.19432789087295532,
+      0.00019684812286868691
+    ],
+    "image_file": "misclassified_test_0_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_0_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 10,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.6315222",
+    "all_probabilities": [
+      0.6315221786499023,
+      0.36782407760620117,
+      0.0006537688313983381
+    ],
+    "image_file": "misclassified_test_10_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_10_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 14,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.6591489",
+    "all_probabilities": [
+      0.6591488718986511,
+      0.34041666984558105,
+      0.0004344561311881989
+    ],
+    "image_file": "misclassified_test_14_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_14_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 16,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.85275453",
+    "all_probabilities": [
+      0.852754533290863,
+      0.14708510041236877,
+      0.00016031289123930037
+    ],
+    "image_file": "misclassified_test_16_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_16_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 24,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.9432556",
+    "all_probabilities": [
+      0.04718410223722458,
+      0.943255603313446,
+      0.00956030935049057
+    ],
+    "image_file": "misclassified_test_24_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_24_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 26,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.53196937",
+    "all_probabilities": [
+      0.46777579188346863,
+      0.5319693684577942,
+      0.0002548459160607308
+    ],
+    "image_file": "misclassified_test_26_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_26_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 38,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.6387077",
+    "all_probabilities": [
+      0.3605954647064209,
+      0.63870769739151,
+      0.0006968433735892177
+    ],
+    "image_file": "misclassified_test_38_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_38_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 109,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.5270839",
+    "all_probabilities": [
+      0.5270838737487793,
+      0.4724438488483429,
+      0.00047226474271155894
+    ],
+    "image_file": "misclassified_test_109_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_109_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 110,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.6146417",
+    "all_probabilities": [
+      0.6146417260169983,
+      0.38185593485832214,
+      0.0035023665986955166
+    ],
+    "image_file": "misclassified_test_110_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_110_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 118,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.99430335",
+    "all_probabilities": [
+      0.9943033456802368,
+      0.0056638834066689014,
+      3.2888605346670374e-05
+    ],
+    "image_file": "misclassified_test_118_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_118_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 135,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.80689126",
+    "all_probabilities": [
+      0.8068912625312805,
+      0.1929483860731125,
+      0.00016038073226809502
+    ],
+    "image_file": "misclassified_test_135_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_135_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 141,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.99204844",
+    "all_probabilities": [
+      0.992048442363739,
+      0.007918642833828926,
+      3.283320984337479e-05
+    ],
+    "image_file": "misclassified_test_141_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_141_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 162,
+    "true_label": "2",
+    "true_class": "Noice",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.8848636",
+    "all_probabilities": [
+      0.8848636150360107,
+      0.09227252751588821,
+      0.022863851860165596
+    ],
+    "image_file": "misclassified_test_162_was_Noice_pred_Car.jpg",
+    "data_file": "misclassified_test_162_was_Noice_pred_Car.npy"
+  },
+  {
+    "sample_idx": 172,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.98204184",
+    "all_probabilities": [
+      0.017421521246433258,
+      0.9820418357849121,
+      0.0005366356926970184
+    ],
+    "image_file": "misclassified_test_172_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_172_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 175,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.6509615",
+    "all_probabilities": [
+      0.6509615182876587,
+      0.3484669029712677,
+      0.0005716179730370641
+    ],
+    "image_file": "misclassified_test_175_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_175_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 180,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.9150359",
+    "all_probabilities": [
+      0.08300115168094635,
+      0.9150359034538269,
+      0.001962919719517231
+    ],
+    "image_file": "misclassified_test_180_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_180_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 220,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.9395655",
+    "all_probabilities": [
+      0.058155860751867294,
+      0.9395654797554016,
+      0.0022786695044487715
+    ],
+    "image_file": "misclassified_test_220_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_220_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 241,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.90826213",
+    "all_probabilities": [
+      0.09078139066696167,
+      0.9082621335983276,
+      0.0009565034997649491
+    ],
+    "image_file": "misclassified_test_241_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_241_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 244,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.8437605",
+    "all_probabilities": [
+      0.8437604904174805,
+      0.15584726631641388,
+      0.0003921948082279414
+    ],
+    "image_file": "misclassified_test_244_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_244_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 252,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9254171",
+    "all_probabilities": [
+      0.9254171252250671,
+      0.07435856759548187,
+      0.0002242960181320086
+    ],
+    "image_file": "misclassified_test_252_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_252_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 255,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9918507",
+    "all_probabilities": [
+      0.9918506741523743,
+      0.008121308870613575,
+      2.7970882001682185e-05
+    ],
+    "image_file": "misclassified_test_255_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_255_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 261,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9446386",
+    "all_probabilities": [
+      0.9446386098861694,
+      0.05520584434270859,
+      0.00015550946409348398
+    ],
+    "image_file": "misclassified_test_261_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_261_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 262,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.9929147",
+    "all_probabilities": [
+      0.006403369829058647,
+      0.9929146766662598,
+      0.0006819046102464199
+    ],
+    "image_file": "misclassified_test_262_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_262_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 271,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.99915445",
+    "all_probabilities": [
+      0.9991544485092163,
+      0.0008383059757761657,
+      7.236503734020516e-06
+    ],
+    "image_file": "misclassified_test_271_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_271_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 273,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.98137784",
+    "all_probabilities": [
+      0.9813778400421143,
+      0.01857249066233635,
+      4.956258999300189e-05
+    ],
+    "image_file": "misclassified_test_273_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_273_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 276,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.803141",
+    "all_probabilities": [
+      0.8031409978866577,
+      0.196478471159935,
+      0.00038044265238568187
+    ],
+    "image_file": "misclassified_test_276_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_276_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 286,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.7464876",
+    "all_probabilities": [
+      0.7464876174926758,
+      0.2523021399974823,
+      0.0012102039763703942
+    ],
+    "image_file": "misclassified_test_286_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_286_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 304,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.84065956",
+    "all_probabilities": [
+      0.8406595587730408,
+      0.1589321345090866,
+      0.0004083211824763566
+    ],
+    "image_file": "misclassified_test_304_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_304_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 307,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.98314387",
+    "all_probabilities": [
+      0.9831438660621643,
+      0.0168180912733078,
+      3.811474743997678e-05
+    ],
+    "image_file": "misclassified_test_307_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_307_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 308,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.6565388",
+    "all_probabilities": [
+      0.6565387845039368,
+      0.3432691693305969,
+      0.00019197480287402868
+    ],
+    "image_file": "misclassified_test_308_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_308_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 388,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9342817",
+    "all_probabilities": [
+      0.9342817068099976,
+      0.06531401723623276,
+      0.0004042621876578778
+    ],
+    "image_file": "misclassified_test_388_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_388_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 391,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.88279283",
+    "all_probabilities": [
+      0.8827928304672241,
+      0.11630762368440628,
+      0.0008995919488370419
+    ],
+    "image_file": "misclassified_test_391_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_391_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 401,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.5294871",
+    "all_probabilities": [
+      0.4696810245513916,
+      0.5294870734214783,
+      0.0008319239132106304
+    ],
+    "image_file": "misclassified_test_401_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_401_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 402,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.8727339",
+    "all_probabilities": [
+      0.1267157346010208,
+      0.8727338910102844,
+      0.0005503782886080444
+    ],
+    "image_file": "misclassified_test_402_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_402_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 428,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.98923385",
+    "all_probabilities": [
+      0.9892338514328003,
+      0.01073678582906723,
+      2.9361854103626683e-05
+    ],
+    "image_file": "misclassified_test_428_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_428_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 433,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.98167175",
+    "all_probabilities": [
+      0.9816717505455017,
+      0.01818397454917431,
+      0.0001443086366634816
+    ],
+    "image_file": "misclassified_test_433_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_433_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 435,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.65168864",
+    "all_probabilities": [
+      0.3479715883731842,
+      0.6516886353492737,
+      0.00033977042767219245
+    ],
+    "image_file": "misclassified_test_435_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_435_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 455,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.98092365",
+    "all_probabilities": [
+      0.9809236526489258,
+      0.018832245841622353,
+      0.00024400973052252084
+    ],
+    "image_file": "misclassified_test_455_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_455_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 456,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.93148726",
+    "all_probabilities": [
+      0.06811929494142532,
+      0.9314872622489929,
+      0.0003934578853659332
+    ],
+    "image_file": "misclassified_test_456_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_456_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 459,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.99740124",
+    "all_probabilities": [
+      0.997401237487793,
+      0.002585305366665125,
+      1.3416884030448273e-05
+    ],
+    "image_file": "misclassified_test_459_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_459_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 474,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9959698",
+    "all_probabilities": [
+      0.9959697723388672,
+      0.004017593339085579,
+      1.2750696441798937e-05
+    ],
+    "image_file": "misclassified_test_474_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_474_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 478,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.68723345",
+    "all_probabilities": [
+      0.30937865376472473,
+      0.6872334480285645,
+      0.0033878388348966837
+    ],
+    "image_file": "misclassified_test_478_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_478_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 479,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.71645945",
+    "all_probabilities": [
+      0.7164594531059265,
+      0.28311124444007874,
+      0.0004293151432648301
+    ],
+    "image_file": "misclassified_test_479_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_479_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 480,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.5090988",
+    "all_probabilities": [
+      0.4693194329738617,
+      0.5090988278388977,
+      0.021581726148724556
+    ],
+    "image_file": "misclassified_test_480_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_480_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 482,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9954579",
+    "all_probabilities": [
+      0.9954578876495361,
+      0.004508924204856157,
+      3.3176751458086073e-05
+    ],
+    "image_file": "misclassified_test_482_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_482_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 484,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.9903122",
+    "all_probabilities": [
+      0.008654947392642498,
+      0.9903122186660767,
+      0.0010328582720831037
+    ],
+    "image_file": "misclassified_test_484_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_484_was_Car_pred_Human.npy"
+  },
+  {
+    "sample_idx": 513,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9298722",
+    "all_probabilities": [
+      0.9298722147941589,
+      0.07001056522130966,
+      0.00011721481860149652
+    ],
+    "image_file": "misclassified_test_513_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_513_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 527,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.9889769",
+    "all_probabilities": [
+      0.9889768958091736,
+      0.01098675187677145,
+      3.6296547477832064e-05
+    ],
+    "image_file": "misclassified_test_527_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_527_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 539,
+    "true_label": "1",
+    "true_class": "Human",
+    "pred_label": "0",
+    "pred_class": "Car",
+    "confidence": "0.70005924",
+    "all_probabilities": [
+      0.7000592350959778,
+      0.29968661069869995,
+      0.0002542236470617354
+    ],
+    "image_file": "misclassified_test_539_was_Human_pred_Car.jpg",
+    "data_file": "misclassified_test_539_was_Human_pred_Car.npy"
+  },
+  {
+    "sample_idx": 599,
+    "true_label": "0",
+    "true_class": "Car",
+    "pred_label": "1",
+    "pred_class": "Human",
+    "confidence": "0.9966487",
+    "all_probabilities": [
+      0.003097678069025278,
+      0.9966487288475037,
+      0.00025361275766044855
+    ],
+    "image_file": "misclassified_test_599_was_Car_pred_Human.jpg",
+    "data_file": "misclassified_test_599_was_Car_pred_Human.npy"
+  }
+]

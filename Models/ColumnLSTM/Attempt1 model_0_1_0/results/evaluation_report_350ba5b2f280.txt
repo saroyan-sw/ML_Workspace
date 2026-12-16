@@ -1,0 +1,70 @@
+================================================================================
+MODEL EVALUATION REPORT
+================================================================================
+Model Fingerprint: 350ba5b2f280
+Generated: 2025-07-30 13:20:52
+
+
+TRAIN DATASET RESULTS
+--------------------------------------------------
+Overall Accuracy: 90.29%
+Macro AUC: 0.9925
+Micro AUC: 0.9874
+Total Samples: 4244
+Correct Predictions: 3832
+Misclassified Samples: 50
+
+Per-Class Metrics:
+Class           Acc(%)   Prec(%)  Rec(%)   F1(%)    AUC      Support  Conf    
+--------------------------------------------------------------------------------
+Car             98.00    81.34    98.00    88.89    0.9893   1650     0.840   
+Human           76.33    96.67    76.33    85.30    0.9879   1559     0.705   
+Noice           99.03    100.00   99.03    99.51    1.0000   1035     0.791   
+
+VAL DATASET RESULTS
+--------------------------------------------------
+Overall Accuracy: 88.90%
+Macro AUC: 0.9876
+Micro AUC: 0.9832
+Total Samples: 910
+Correct Predictions: 809
+Misclassified Samples: 50
+
+Per-Class Metrics:
+Class           Acc(%)   Prec(%)  Rec(%)   F1(%)    AUC      Support  Conf    
+--------------------------------------------------------------------------------
+Car             97.18    79.81    97.18    87.64    0.9829   354      0.831   
+Human           72.03    94.12    72.03    81.60    0.9790   311      0.704   
+Noice           98.37    100.00   98.37    99.18    1.0000   245      0.778   
+
+TEST DATASET RESULTS
+--------------------------------------------------
+Overall Accuracy: 89.99%
+Macro AUC: 0.9892
+Micro AUC: 0.9850
+Total Samples: 909
+Correct Predictions: 818
+Misclassified Samples: 50
+
+Per-Class Metrics:
+Class           Acc(%)   Prec(%)  Rec(%)   F1(%)    AUC      Support  Conf    
+--------------------------------------------------------------------------------
+Car             97.38    81.11    97.38    88.51    0.9842   344      0.837   
+Human           77.39    95.36    77.39    85.44    0.9821   345      0.714   
+Noice           98.18    100.00   98.18    99.08    1.0000   220      0.785   
+
+================================================================================
+DATASET COMPARISON SUMMARY
+================================================================================
+Best Overall Accuracy: train (90.29%)
+Best Macro AUC: train (0.9925)
+
+Best Performance by Class (Accuracy):
+Car: train (98.00%)
+Human: test (77.39%)
+Noice: train (99.03%)
+
+Best Performance by Class (AUC):
+Car: train (0.9893)
+Human: train (0.9879)
+Noice: train (1.0000)

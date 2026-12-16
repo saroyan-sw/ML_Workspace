@@ -1,0 +1,38 @@
+{
+  "model_fingerprint": "0ecc59eaffae",
+  "timestamp": "2025-07-30T15:45:34.217927",
+  "model_config": {},
+  "class_names": [
+    "Car",
+    "Human",
+    "Noice"
+  ],
+  "is_video": false,
+  "training_history": null,
+  "model_architechture": "Model(\n  (relu): ReLU()\n  (flatten): Flatten(start_dim=1, end_dim=-1)\n  (conv1): Conv2d(3, 25, kernel_size=(5, 5), stride=(1, 1), padding=same)\n  (bn1): BatchNorm2d(25, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n  (inc1): InceptionCell(\n    (conv_1x1): Conv2d(25, 16, kernel_size=(1, 1), stride=(1, 1))\n    (conv_3x3_reduce): Conv2d(25, 12, kernel_size=(1, 1), stride=(1, 1))\n    (conv_3x3): Conv2d(12, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n    (conv_5x5_reduce): Conv2d(25, 4, kernel_size=(1, 1), stride=(1, 1))\n    (conv_5x5): Conv2d(4, 8, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2))\n    (pool_proj_3x3): MaxPool2d(kernel_size=3, stride=1, padding=1, dilation=1, ceil_mode=False)\n    (pool_proj): Conv2d(25, 8, kernel_size=(1, 1), stride=(1, 1))\n  )\n  (bn3): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)\n  (avg_pool2): AvgPool2d(kernel_size=5, stride=2, padding=0)\n  (global_avg_pool): AdaptiveAvgPool2d(output_size=1)\n  (lstm): LSTM(1472, 3, batch_first=True)\n  (dropout): Dropout(p=0.5, inplace=False)\n  (dense1): Linear(in_features=114, out_features=3, bias=True)\n)",
+  "total_parameters": 25483,
+  "trainable_parameters": 25483,
+  "results_summary": {
+    "train": {
+      "overall_accuracy": 93.89726672950047,
+      "macro_auc": 0.9906942406744466,
+      "micro_auc": 0.9925573532429439,
+      "total_samples": 4244,
+      "num_misclassified": 50
+    },
+    "val": {
+      "overall_accuracy": 90.98901098901099,
+      "macro_auc": 0.9810731525694552,
+      "micro_auc": 0.9854516362758122,
+      "total_samples": 910,
+      "num_misclassified": 50
+    },
+    "test": {
+      "overall_accuracy": 89.65896589658966,
+      "macro_auc": 0.9826656629323374,
+      "micro_auc": 0.9859478797164645,
+      "total_samples": 909,
+      "num_misclassified": 50
+    }
+  }
+}

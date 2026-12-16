@@ -1,0 +1,137 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Interactive Cluster Visualization - val</title>
+            <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+            <style>
+                .image-modal {
+                    display: none;
+                    position: fixed;
+                    z-index: 1000;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-color: rgba(0,0,0,0.8);
+                }
+                .image-modal-content {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    max-width: 90%;
+                    max-height: 90%;
+                    background: white;
+                    padding: 20px;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                }
+                .modal-image {
+                    max-width: 100%;
+                    max-height: 70vh;
+                    object-fit: contain;
+                }
+                .close {
+                    color: #aaa;
+                    float: right;
+                    font-size: 28px;
+                    font-weight: bold;
+                    cursor: pointer;
+                }
+                .close:hover {
+                    color: black;
+                }
+                .image-info {
+                    margin-top: 10px;
+                    font-family: Arial, sans-serif;
+                }
+            </style>
+        </head>
+        <body>
+            <div id="plotly-div"></div>
+            
+            <!-- Modal for displaying images -->
+            <div id="imageModal" class="image-modal">
+                <div class="image-modal-content">
+                    <span class="close" onclick="closeModal()">&times;</span>
+                    <img id="modalImage" src="" alt="Sample Image" class="modal-image">
+                    <div id="imageInfo" class="image-info"></div>
+                </div>
+            </div>
+
+            <script>
+                // Plot data
+                var plotData = [{"x":12.1221580505,"y":-12.3581361771,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.5650194883,"sample_idx":1,"image_path":"..\/misclassified\/misclassified_val_1_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.092499733,"y":-11.6560058594,"cluster_id":0,"true_class":0,"pred_class":1,"confidence":0.7944360375,"sample_idx":6,"image_path":"..\/misclassified\/misclassified_val_6_was_0_pred_1.npy.gif","file_type":"gif"},{"x":11.7754383087,"y":-12.1763496399,"cluster_id":1,"true_class":2,"pred_class":0,"confidence":0.3720411658,"sample_idx":8,"image_path":"..\/misclassified\/misclassified_val_8_was_2_pred_0.npy.gif","file_type":"gif"},{"x":12.1191530228,"y":-11.6152868271,"cluster_id":0,"true_class":0,"pred_class":1,"confidence":0.6204186678,"sample_idx":20,"image_path":"..\/misclassified\/misclassified_val_20_was_0_pred_1.npy.gif","file_type":"gif"},{"x":12.3983640671,"y":-12.1950101852,"cluster_id":0,"true_class":2,"pred_class":0,"confidence":0.8807798624,"sample_idx":24,"image_path":"..\/misclassified\/misclassified_val_24_was_2_pred_0.npy.gif","file_type":"gif"},{"x":11.6362953186,"y":-12.0912847519,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.7360144258,"sample_idx":26,"image_path":"..\/misclassified\/misclassified_val_26_was_1_pred_0.npy.gif","file_type":"gif"},{"x":11.8415718079,"y":-11.5947189331,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.5734086037,"sample_idx":28,"image_path":"..\/misclassified\/misclassified_val_28_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.3328418732,"y":-12.2441177368,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.5695260763,"sample_idx":35,"image_path":"..\/misclassified\/misclassified_val_35_was_1_pred_0.npy.gif","file_type":"gif"},{"x":11.957950592,"y":-12.0655174255,"cluster_id":1,"true_class":0,"pred_class":2,"confidence":0.9825904965,"sample_idx":36,"image_path":"..\/misclassified\/misclassified_val_36_was_0_pred_2.npy.gif","file_type":"gif"},{"x":12.3397579193,"y":-11.7319374084,"cluster_id":0,"true_class":0,"pred_class":2,"confidence":0.5562981367,"sample_idx":39,"image_path":"..\/misclassified\/misclassified_val_39_was_0_pred_2.npy.gif","file_type":"gif"},{"x":12.4125471115,"y":-11.9224100113,"cluster_id":0,"true_class":0,"pred_class":1,"confidence":0.8920307159,"sample_idx":41,"image_path":"..\/misclassified\/misclassified_val_41_was_0_pred_1.npy.gif","file_type":"gif"},{"x":11.8303756714,"y":-12.1268987656,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.6843102574,"sample_idx":42,"image_path":"..\/misclassified\/misclassified_val_42_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.4256381989,"y":-12.0663576126,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.6515982151,"sample_idx":56,"image_path":"..\/misclassified\/misclassified_val_56_was_1_pred_0.npy.gif","file_type":"gif"},{"x":11.79936409,"y":-12.1587734222,"cluster_id":1,"true_class":2,"pred_class":0,"confidence":0.6699921489,"sample_idx":62,"image_path":"..\/misclassified\/misclassified_val_62_was_2_pred_0.npy.gif","file_type":"gif"},{"x":11.9672708511,"y":-12.3017950058,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.4898714721,"sample_idx":64,"image_path":"..\/misclassified\/misclassified_val_64_was_1_pred_0.npy.gif","file_type":"gif"},{"x":11.7573471069,"y":-12.0253286362,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.5089856386,"sample_idx":67,"image_path":"..\/misclassified\/misclassified_val_67_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.4044408798,"y":-11.8010339737,"cluster_id":0,"true_class":2,"pred_class":0,"confidence":0.5231187344,"sample_idx":68,"image_path":"..\/misclassified\/misclassified_val_68_was_2_pred_0.npy.gif","file_type":"gif"},{"x":11.6616010666,"y":-11.9952030182,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.6095534563,"sample_idx":72,"image_path":"..\/misclassified\/misclassified_val_72_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.4287109375,"y":-11.7839221954,"cluster_id":0,"true_class":0,"pred_class":2,"confidence":0.6850517988,"sample_idx":101,"image_path":"..\/misclassified\/misclassified_val_101_was_0_pred_2.npy.gif","file_type":"gif"},{"x":12.2055301666,"y":-11.8659620285,"cluster_id":0,"true_class":0,"pred_class":1,"confidence":0.8733199239,"sample_idx":120,"image_path":"..\/misclassified\/misclassified_val_120_was_0_pred_1.npy.gif","file_type":"gif"},{"x":11.9483919144,"y":-12.3924741745,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.5939776301,"sample_idx":121,"image_path":"..\/misclassified\/misclassified_val_121_was_1_pred_0.npy.gif","file_type":"gif"},{"x":11.9666433334,"y":-11.6343126297,"cluster_id":0,"true_class":0,"pred_class":1,"confidence":0.9026153088,"sample_idx":123,"image_path":"..\/misclassified\/misclassified_val_123_was_0_pred_1.npy.gif","file_type":"gif"},{"x":11.8923511505,"y":-12.1664352417,"cluster_id":1,"true_class":0,"pred_class":2,"confidence":0.8518154025,"sample_idx":128,"image_path":"..\/misclassified\/misclassified_val_128_was_0_pred_2.npy.gif","file_type":"gif"},{"x":11.7857465744,"y":-11.8090724945,"cluster_id":1,"true_class":0,"pred_class":2,"confidence":0.61000669,"sample_idx":136,"image_path":"..\/misclassified\/misclassified_val_136_was_0_pred_2.npy.gif","file_type":"gif"},{"x":11.7021970749,"y":-11.8257398605,"cluster_id":1,"true_class":2,"pred_class":0,"confidence":0.501755774,"sample_idx":140,"image_path":"..\/misclassified\/misclassified_val_140_was_2_pred_0.npy.gif","file_type":"gif"},{"x":12.0682220459,"y":-11.7422924042,"cluster_id":1,"true_class":0,"pred_class":1,"confidence":0.9174119234,"sample_idx":141,"image_path":"..\/misclassified\/misclassified_val_141_was_0_pred_1.npy.gif","file_type":"gif"},{"x":12.2886800766,"y":-11.7283058167,"cluster_id":0,"true_class":1,"pred_class":0,"confidence":0.7262203693,"sample_idx":145,"image_path":"..\/misclassified\/misclassified_val_145_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.1220016479,"y":-12.3752470016,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.6138634682,"sample_idx":150,"image_path":"..\/misclassified\/misclassified_val_150_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.3036432266,"y":-12.1514101028,"cluster_id":1,"true_class":2,"pred_class":1,"confidence":0.5334265828,"sample_idx":153,"image_path":"..\/misclassified\/misclassified_val_153_was_2_pred_1.npy.gif","file_type":"gif"},{"x":11.8209028244,"y":-11.9730262756,"cluster_id":1,"true_class":1,"pred_class":0,"confidence":0.5667564273,"sample_idx":157,"image_path":"..\/misclassified\/misclassified_val_157_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.3191738129,"y":-11.93450737,"cluster_id":0,"true_class":1,"pred_class":0,"confidence":0.8661388755,"sample_idx":167,"image_path":"..\/misclassified\/misclassified_val_167_was_1_pred_0.npy.gif","file_type":"gif"},{"x":12.0693035126,"y":-11.8059129715,"cluster_id":0,"true_class":0,"pred_class":1,"confidence":0.9141397476,"sample_idx":170,"image_path":"..\/misclassified\/misclassified_val_170_was_0_pred_1.npy.gif","file_type":"gif"}];
+                
+                // Create the plot
+                var data = [{
+                    x: plotData.map(d => d.x),
+                    y: plotData.map(d => d.y),
+                    mode: 'markers',
+                    type: 'scatter',
+                    marker: {
+                        color: plotData.map(d => d.cluster_id),
+                        colorscale: 'Viridis',
+                        size: 8,
+                        opacity: 0.7
+                    },
+                    text: plotData.map(d => `Cluster: ${d.cluster_id}<br>True: ${d.true_class}<br>Pred: ${d.pred_class}<br>Conf: ${d.confidence.toFixed(3)}<br>Index: ${d.sample_idx}`),
+                    hovertemplate: '%{text}<br><i>Click to view image</i><extra></extra>',
+                    customdata: plotData.map(d => [d.image_path, d.true_class, d.pred_class, d.confidence, d.sample_idx, d.cluster_id])
+                }];
+                
+                var layout = {
+                    title: 'Interactive Cluster Visualization - val (Click points to view images)',
+                    xaxis: { title: 't-SNE 1' },
+                    yaxis: { title: 't-SNE 2' },
+                    width: 800,
+                    height: 600,
+                    hovermode: 'closest'
+                };
+                
+                Plotly.newPlot('plotly-div', data, layout);
+                
+                // Handle point clicks
+                document.getElementById('plotly-div').on('plotly_click', function(eventData) {
+                    if (eventData.points.length > 0) {
+                        var point = eventData.points[0];
+                        var customData = point.customdata;
+                        var imagePath = customData[0];
+                        var trueClass = customData[1];
+                        var predClass = customData[2];
+                        var confidence = customData[3];
+                        var sampleIdx = customData[4];
+                        var clusterId = customData[5];
+                        
+                        // Update modal content
+                        document.getElementById('modalImage').src = imagePath;
+                        document.getElementById('imageInfo').innerHTML = 
+                            `<strong>Sample Index:</strong> ${sampleIdx}<br>
+                            <strong>True Class:</strong> ${trueClass}<br>
+                            <strong>Predicted Class:</strong> ${predClass}<br>
+                            <strong>Confidence:</strong> ${confidence.toFixed(3)}<br>
+                            <strong>Cluster ID:</strong> ${clusterId}<br>
+                            <strong>File:</strong> ${imagePath.split('/').pop()}`;
+                        
+                        // Show modal
+                        document.getElementById('imageModal').style.display = 'block';
+                    }
+                });
+                
+                // Close modal function
+                function closeModal() {
+                    document.getElementById('imageModal').style.display = 'none';
+                }
+                
+                // Close modal when clicking outside
+                window.onclick = function(event) {
+                    var modal = document.getElementById('imageModal');
+                    if (event.target == modal) {
+                        modal.style.display = 'none';
+                    }
+                }
+            </script>
+        </body>
+        </html>
+        

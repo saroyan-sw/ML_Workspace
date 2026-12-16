@@ -1,0 +1,70 @@
+================================================================================
+MODEL EVALUATION REPORT
+================================================================================
+Model Fingerprint: fe00e29e2c50
+Generated: 2025-08-11 15:53:08
+
+
+TRAIN DATASET RESULTS
+--------------------------------------------------
+Overall Accuracy: 86.48%
+Macro AUC: 0.9652
+Micro AUC: 0.9711
+Total Samples: 821
+Correct Predictions: 710
+Misclassified Samples: 50
+
+Per-Class Metrics:
+Class           Acc(%)   Prec(%)  Rec(%)   F1(%)    AUC      Support  Conf    
+--------------------------------------------------------------------------------
+0               90.76    81.46    90.76    85.86    0.9494   368      0.797   
+1               54.20    84.52    54.20    66.05    0.9558   131      0.820   
+2               94.72    93.27    94.72    93.99    0.9885   322      0.932   
+
+VAL DATASET RESULTS
+--------------------------------------------------
+Overall Accuracy: 81.92%
+Macro AUC: 0.9398
+Micro AUC: 0.9456
+Total Samples: 177
+Correct Predictions: 145
+Misclassified Samples: 32
+
+Per-Class Metrics:
+Class           Acc(%)   Prec(%)  Rec(%)   F1(%)    AUC      Support  Conf    
+--------------------------------------------------------------------------------
+0               86.05    79.57    86.05    82.68    0.9146   86       0.791   
+1               48.15    61.90    48.15    54.17    0.9175   27       0.754   
+2               90.62    92.06    90.62    91.34    0.9772   64       0.942   
+
+TEST DATASET RESULTS
+--------------------------------------------------
+Overall Accuracy: 80.68%
+Macro AUC: 0.9439
+Micro AUC: 0.9482
+Total Samples: 176
+Correct Predictions: 142
+Misclassified Samples: 34
+
+Per-Class Metrics:
+Class           Acc(%)   Prec(%)  Rec(%)   F1(%)    AUC      Support  Conf    
+--------------------------------------------------------------------------------
+0               83.10    72.84    83.10    77.63    0.9018   71       0.819   
+1               41.38    92.31    41.38    57.14    0.9482   29       0.807   
+2               93.42    86.59    93.42    89.87    0.9741   76       0.945   
+
+================================================================================
+DATASET COMPARISON SUMMARY
+================================================================================
+Best Overall Accuracy: train (86.48%)
+Best Macro AUC: train (0.9652)
+
+Best Performance by Class (Accuracy):
+0: train (90.76%)
+1: train (54.20%)
+2: train (94.72%)
+
+Best Performance by Class (AUC):
+0: train (0.9494)
+1: train (0.9558)
+2: train (0.9885)

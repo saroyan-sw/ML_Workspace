@@ -1,0 +1,30 @@
+=== CLUSTER 7 ANALYSIS REPORT
+Generated: 2025-07-30 11:20:32
+
+== BASIC STATISTICS ==
+Cluster Size: 7 samples
+Average Confidence: 0.718
+Confidence Range: 0.539 - 0.937
+
+== ERROR PATERNS ==
+Dominant Error Pattern: Human -> Car (4 samples)
+All Error Patterns:
+  Human -> Car: 4 samples (57.1%)
+  Car -> Human: 3 samples (42.9%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  Human: 4 samples (57.1%)
+  Car: 3 samples (42.9%)
+Predicted Class Distribution:
+  Human: 3 samples (42.9%)
+  Car: 4 samples (57.1%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.718
+Std Dev: 0.126
+Median: 0.690
+Q25: 0.635
+Q75: 0.796
+
+== RECOMMENDATIONS ==

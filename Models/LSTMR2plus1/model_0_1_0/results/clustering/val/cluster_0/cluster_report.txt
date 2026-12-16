@@ -1,0 +1,34 @@
+=== CLUSTER 0 ANALYSIS REPORT
+Generated: 2025-08-11 15:53:05
+
+== BASIC STATISTICS ==
+Cluster Size: 12 samples
+Average Confidence: 0.770
+Confidence Range: 0.523 - 0.914
+
+== ERROR PATERNS ==
+Dominant Error Pattern: 0 -> 1 (6 samples)
+All Error Patterns:
+  0 -> 1: 6 samples (50.0%)
+  2 -> 0: 2 samples (16.7%)
+  0 -> 2: 2 samples (16.7%)
+  1 -> 0: 2 samples (16.7%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  0: 8 samples (66.7%)
+  1: 2 samples (16.7%)
+  2: 2 samples (16.7%)
+Predicted Class Distribution:
+  0: 4 samples (33.3%)
+  1: 6 samples (50.0%)
+  2: 2 samples (16.7%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.770
+Std Dev: 0.137
+Median: 0.830
+Q25: 0.669
+Q75: 0.884
+
+== RECOMMENDATIONS ==

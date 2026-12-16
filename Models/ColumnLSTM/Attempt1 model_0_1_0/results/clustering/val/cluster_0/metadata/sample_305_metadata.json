@@ -1,0 +1,17 @@
+{
+  "sample_idx": 305,
+  "true_label": "1",
+  "true_class": "Human",
+  "pred_label": "0",
+  "pred_class": "Car",
+  "confidence": "0.66878474",
+  "all_probabilities": [
+    0.6687847375869751,
+    0.33119693398475647,
+    1.8353959603700787e-05
+  ],
+  "image_file": "misclassified_val_305_was_Human_pred_Car.jpg",
+  "data_file": "misclassified_val_305_was_Human_pred_Car.npy",
+  "cluster_id": 0,
+  "cluster_assignment_timestamp": "2025-07-30T11:03:40.285522"
+}

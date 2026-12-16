@@ -1,0 +1,63 @@
+{
+  "0": {
+    "error_patterns": {
+      "0 -> 1": 6,
+      "2 -> 0": 2,
+      "0 -> 2": 2,
+      "1 -> 0": 2
+    },
+    "confidence_stats": {
+      "mean": "0.7695473",
+      "std": "0.13667643",
+      "min": "0.52311873",
+      "max": "0.91413975",
+      "median": "0.83028746"
+    },
+    "true_class_distribution": {
+      "0": 8,
+      "2": 2,
+      "1": 2
+    },
+    "pred_class_distribution": {
+      "1": 6,
+      "0": 4,
+      "2": 2
+    },
+    "dominant_error_pattern": [
+      "0 -> 1",
+      6
+    ],
+    "cluster_size": 12
+  },
+  "1": {
+    "error_patterns": {
+      "1 -> 0": 12,
+      "2 -> 0": 3,
+      "0 -> 2": 3,
+      "0 -> 1": 1,
+      "2 -> 1": 1
+    },
+    "confidence_stats": {
+      "mean": "0.6300962",
+      "std": "0.14429761",
+      "min": "0.37204117",
+      "max": "0.9825905",
+      "median": "0.6017655"
+    },
+    "true_class_distribution": {
+      "1": 12,
+      "2": 4,
+      "0": 4
+    },
+    "pred_class_distribution": {
+      "0": 15,
+      "2": 3,
+      "1": 2
+    },
+    "dominant_error_pattern": [
+      "1 -> 0",
+      12
+    ],
+    "cluster_size": 20
+  }
+}

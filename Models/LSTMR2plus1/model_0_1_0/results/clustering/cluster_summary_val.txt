@@ -1,0 +1,21 @@
+=== Clustering Summary for val ===
+Method: kmeans
+Clusters found: 2
+Total samples: 32
+Silhouette Score: 0.012
+
+=== Cluster Details ===
+
+Cluster 0:
+  Size: 12 samples
+  Error pattern: 0 -> 1
+  Average confidence: 0.770
+  Dominant error: 0 -> 1 (6 samples)
+  Confidence range: 0.523 - 0.914
+
+Cluster 1:
+  Size: 20 samples
+  Error pattern: 1 -> 0
+  Average confidence: 0.630
+  Dominant error: 1 -> 0 (12 samples)
+  Confidence range: 0.372 - 0.983

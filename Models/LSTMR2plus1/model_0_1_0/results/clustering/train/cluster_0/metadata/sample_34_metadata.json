@@ -1,0 +1,17 @@
+{
+  "sample_idx": 34,
+  "true_label": "1",
+  "true_class": 1,
+  "pred_label": "0",
+  "pred_class": 0,
+  "confidence": "0.61575854",
+  "all_probabilities": [
+    0.6157585382461548,
+    0.2962401509284973,
+    0.0880013033747673
+  ],
+  "gif_file": "misclassified_train_34_was_1_pred_0.npy.gif",
+  "data_file": "misclassified_train_34_was_1_pred_0.npy",
+  "cluster_id": 0,
+  "cluster_assignment_timestamp": "2025-08-11T15:53:01.911103"
+}

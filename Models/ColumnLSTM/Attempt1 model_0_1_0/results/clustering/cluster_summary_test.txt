@@ -1,0 +1,70 @@
+=== Clustering Summary for test ===
+Method: kmeans
+Clusters found: 9
+Total samples: 50
+Silhouette Score: 0.005
+
+=== Cluster Details ===
+
+Cluster 0:
+  Size: 3 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.855
+  Dominant error: Human -> Car (2 samples)
+  Confidence range: 0.639 - 0.995
+
+Cluster 1:
+  Size: 9 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.865
+  Dominant error: Human -> Car (6 samples)
+  Confidence range: 0.652 - 0.992
+
+Cluster 2:
+  Size: 4 samples
+  Error pattern: Car -> Car
+  Average confidence: 0.754
+  Dominant error: Car -> Human (2 samples)
+  Confidence range: 0.509 - 0.994
+
+Cluster 3:
+  Size: 11 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.800
+  Dominant error: Human -> Car (6 samples)
+  Confidence range: 0.527 - 0.997
+
+Cluster 4:
+  Size: 5 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.905
+  Dominant error: Human -> Car (3 samples)
+  Confidence range: 0.807 - 0.999
+
+Cluster 5:
+  Size: 3 samples
+  Error pattern: Car -> Human
+  Average confidence: 0.819
+  Dominant error: Car -> Human (2 samples)
+  Confidence range: 0.529 - 0.989
+
+Cluster 6:
+  Size: 5 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.860
+  Dominant error: Human -> Car (4 samples)
+  Confidence range: 0.615 - 0.996
+
+Cluster 7:
+  Size: 5 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.894
+  Dominant error: Human -> Car (4 samples)
+  Confidence range: 0.651 - 0.997
+
+Cluster 8:
+  Size: 5 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.867
+  Dominant error: Human -> Car (5 samples)
+  Confidence range: 0.632 - 0.992

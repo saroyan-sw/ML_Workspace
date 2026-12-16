@@ -1,0 +1,137 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Interactive Cluster Visualization - val</title>
+            <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+            <style>
+                .image-modal {
+                    display: none;
+                    position: fixed;
+                    z-index: 1000;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-color: rgba(0,0,0,0.8);
+                }
+                .image-modal-content {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    max-width: 90%;
+                    max-height: 90%;
+                    background: white;
+                    padding: 20px;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                }
+                .modal-image {
+                    max-width: 100%;
+                    max-height: 70vh;
+                    object-fit: contain;
+                }
+                .close {
+                    color: #aaa;
+                    float: right;
+                    font-size: 28px;
+                    font-weight: bold;
+                    cursor: pointer;
+                }
+                .close:hover {
+                    color: black;
+                }
+                .image-info {
+                    margin-top: 10px;
+                    font-family: Arial, sans-serif;
+                }
+            </style>
+        </head>
+        <body>
+            <div id="plotly-div"></div>
+            
+            <!-- Modal for displaying images -->
+            <div id="imageModal" class="image-modal">
+                <div class="image-modal-content">
+                    <span class="close" onclick="closeModal()">&times;</span>
+                    <img id="modalImage" src="" alt="Sample Image" class="modal-image">
+                    <div id="imageInfo" class="image-info"></div>
+                </div>
+            </div>
+
+            <script>
+                // Plot data
+                var plotData = [{"x":-1.2143324614,"y":1.3964668512,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.6588179469,"sample_idx":13,"image_path":"..\/misclassified\/misclassified_val_13_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.2835403085,"y":0.5831127763,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9738117456,"sample_idx":25,"image_path":"..\/misclassified\/misclassified_val_25_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.226279974,"y":0.809012711,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9096876383,"sample_idx":62,"image_path":"..\/misclassified\/misclassified_val_62_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.6830658913,"y":1.8294234276,"cluster_id":0,"true_class":"Noice","pred_class":"Car","confidence":0.8782562017,"sample_idx":75,"image_path":"..\/misclassified\/misclassified_val_75_was_Noice_pred_Car.jpg","file_type":"jpg"},{"x":-0.3878096342,"y":1.3093732595,"cluster_id":0,"true_class":"Human","pred_class":"Noice","confidence":0.9333537221,"sample_idx":87,"image_path":"..\/misclassified\/misclassified_val_87_was_Human_pred_Noice.jpg","file_type":"jpg"},{"x":-1.6154634953,"y":0.14992176,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9566971064,"sample_idx":112,"image_path":"..\/misclassified\/misclassified_val_112_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-2.2017235756,"y":1.9509520531,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.9863420129,"sample_idx":125,"image_path":"..\/misclassified\/misclassified_val_125_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.6829935312,"y":-0.2171181291,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9429745078,"sample_idx":139,"image_path":"..\/misclassified\/misclassified_val_139_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.1450533867,"y":0.0500255749,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9024006128,"sample_idx":151,"image_path":"..\/misclassified\/misclassified_val_151_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.0528608561,"y":1.9093388319,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.9977498651,"sample_idx":153,"image_path":"..\/misclassified\/misclassified_val_153_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.571923852,"y":1.1387894154,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9409418702,"sample_idx":158,"image_path":"..\/misclassified\/misclassified_val_158_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.6327322721,"y":-0.4207853079,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.8849193454,"sample_idx":173,"image_path":"..\/misclassified\/misclassified_val_173_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-2.0952756405,"y":0.8268530965,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.7191044688,"sample_idx":176,"image_path":"..\/misclassified\/misclassified_val_176_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.4673371911,"y":1.4080920219,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.7189553976,"sample_idx":177,"image_path":"..\/misclassified\/misclassified_val_177_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.1978647709,"y":0.3466913998,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9826720953,"sample_idx":181,"image_path":"..\/misclassified\/misclassified_val_181_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.5860289931,"y":0.6502367854,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.5591539741,"sample_idx":214,"image_path":"..\/misclassified\/misclassified_val_214_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-2.2289142609,"y":0.4188870192,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.6411188245,"sample_idx":219,"image_path":"..\/misclassified\/misclassified_val_219_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.9139028788,"y":1.0226768255,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.900711894,"sample_idx":222,"image_path":"..\/misclassified\/misclassified_val_222_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.6318666935,"y":1.5078895092,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9443391562,"sample_idx":229,"image_path":"..\/misclassified\/misclassified_val_229_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.3663027287,"y":0.901048243,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9885441661,"sample_idx":253,"image_path":"..\/misclassified\/misclassified_val_253_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.539819479,"y":-0.8159636259,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9904444814,"sample_idx":262,"image_path":"..\/misclassified\/misclassified_val_262_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.2555246353,"y":0.0834182352,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9789051414,"sample_idx":280,"image_path":"..\/misclassified\/misclassified_val_280_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.4898054898,"y":1.7383921146,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.9943063855,"sample_idx":307,"image_path":"..\/misclassified\/misclassified_val_307_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.9615652561,"y":0.0649653748,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9133565426,"sample_idx":319,"image_path":"..\/misclassified\/misclassified_val_319_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.8065151572,"y":-0.0508331396,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.6283980608,"sample_idx":323,"image_path":"..\/misclassified\/misclassified_val_323_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.1508467197,"y":-0.8460818529,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9866932034,"sample_idx":336,"image_path":"..\/misclassified\/misclassified_val_336_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.4433606863,"y":1.38316679,"cluster_id":0,"true_class":"Car","pred_class":"Human","confidence":0.9256296158,"sample_idx":338,"image_path":"..\/misclassified\/misclassified_val_338_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-2.3289175034,"y":0.9451099634,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.773830533,"sample_idx":351,"image_path":"..\/misclassified\/misclassified_val_351_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.2395224124,"y":0.5114255548,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.8967075944,"sample_idx":353,"image_path":"..\/misclassified\/misclassified_val_353_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.8407000303,"y":-0.6049904823,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.8815013766,"sample_idx":356,"image_path":"..\/misclassified\/misclassified_val_356_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.23612988,"y":0.6111613512,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.764008522,"sample_idx":365,"image_path":"..\/misclassified\/misclassified_val_365_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-0.5897829533,"y":-0.0473341532,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.5455694795,"sample_idx":375,"image_path":"..\/misclassified\/misclassified_val_375_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.5897089243,"y":2.2836835384,"cluster_id":0,"true_class":"Noice","pred_class":"Car","confidence":0.8795282245,"sample_idx":421,"image_path":"..\/misclassified\/misclassified_val_421_was_Noice_pred_Car.jpg","file_type":"jpg"},{"x":-2.1761407852,"y":-0.5447767973,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9917930961,"sample_idx":424,"image_path":"..\/misclassified\/misclassified_val_424_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.8317098618,"y":-0.4108341634,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.6520306468,"sample_idx":434,"image_path":"..\/misclassified\/misclassified_val_434_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.7350622416,"y":1.7175109386,"cluster_id":1,"true_class":"Noice","pred_class":"Human","confidence":0.9186218977,"sample_idx":481,"image_path":"..\/misclassified\/misclassified_val_481_was_Noice_pred_Human.jpg","file_type":"jpg"},{"x":-0.670697093,"y":-0.5658057928,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.6011909842,"sample_idx":486,"image_path":"..\/misclassified\/misclassified_val_486_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.9852015972,"y":0.6968467236,"cluster_id":1,"true_class":"Human","pred_class":"Noice","confidence":0.5973172784,"sample_idx":489,"image_path":"..\/misclassified\/misclassified_val_489_was_Human_pred_Noice.jpg","file_type":"jpg"},{"x":-1.0077786446,"y":-0.0318800658,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9374862313,"sample_idx":517,"image_path":"..\/misclassified\/misclassified_val_517_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.7848097682,"y":0.249755457,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.7050945163,"sample_idx":526,"image_path":"..\/misclassified\/misclassified_val_526_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.3774213791,"y":0.619348824,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.674073875,"sample_idx":548,"image_path":"..\/misclassified\/misclassified_val_548_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-2.46094203,"y":-0.0287245922,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.8985736966,"sample_idx":570,"image_path":"..\/misclassified\/misclassified_val_570_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-2.246325016,"y":0.3886717558,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.7942516804,"sample_idx":580,"image_path":"..\/misclassified\/misclassified_val_580_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":0.0198610164,"y":-0.23650226,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.986615777,"sample_idx":583,"image_path":"..\/misclassified\/misclassified_val_583_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.3344731331,"y":0.0526918024,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9548499584,"sample_idx":593,"image_path":"..\/misclassified\/misclassified_val_593_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-1.6257512569,"y":2.2373697758,"cluster_id":0,"true_class":"Noice","pred_class":"Car","confidence":0.548823297,"sample_idx":595,"image_path":"..\/misclassified\/misclassified_val_595_was_Noice_pred_Car.jpg","file_type":"jpg"},{"x":-2.2881166935,"y":1.4983700514,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.7972663045,"sample_idx":600,"image_path":"..\/misclassified\/misclassified_val_600_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.2288966179,"y":0.4612484276,"cluster_id":1,"true_class":"Car","pred_class":"Human","confidence":0.9412128925,"sample_idx":601,"image_path":"..\/misclassified\/misclassified_val_601_was_Car_pred_Human.jpg","file_type":"jpg"},{"x":-0.4419819117,"y":0.4541160166,"cluster_id":1,"true_class":"Human","pred_class":"Car","confidence":0.9558079243,"sample_idx":621,"image_path":"..\/misclassified\/misclassified_val_621_was_Human_pred_Car.jpg","file_type":"jpg"},{"x":-1.2194041014,"y":-0.8810514808,"cluster_id":0,"true_class":"Human","pred_class":"Car","confidence":0.5883525014,"sample_idx":636,"image_path":"..\/misclassified\/misclassified_val_636_was_Human_pred_Car.jpg","file_type":"jpg"}];
+                
+                // Create the plot
+                var data = [{
+                    x: plotData.map(d => d.x),
+                    y: plotData.map(d => d.y),
+                    mode: 'markers',
+                    type: 'scatter',
+                    marker: {
+                        color: plotData.map(d => d.cluster_id),
+                        colorscale: 'Viridis',
+                        size: 8,
+                        opacity: 0.7
+                    },
+                    text: plotData.map(d => `Cluster: ${d.cluster_id}<br>True: ${d.true_class}<br>Pred: ${d.pred_class}<br>Conf: ${d.confidence.toFixed(3)}<br>Index: ${d.sample_idx}`),
+                    hovertemplate: '%{text}<br><i>Click to view image</i><extra></extra>',
+                    customdata: plotData.map(d => [d.image_path, d.true_class, d.pred_class, d.confidence, d.sample_idx, d.cluster_id])
+                }];
+                
+                var layout = {
+                    title: 'Interactive Cluster Visualization - val (Click points to view images)',
+                    xaxis: { title: 't-SNE 1' },
+                    yaxis: { title: 't-SNE 2' },
+                    width: 800,
+                    height: 600,
+                    hovermode: 'closest'
+                };
+                
+                Plotly.newPlot('plotly-div', data, layout);
+                
+                // Handle point clicks
+                document.getElementById('plotly-div').on('plotly_click', function(eventData) {
+                    if (eventData.points.length > 0) {
+                        var point = eventData.points[0];
+                        var customData = point.customdata;
+                        var imagePath = customData[0];
+                        var trueClass = customData[1];
+                        var predClass = customData[2];
+                        var confidence = customData[3];
+                        var sampleIdx = customData[4];
+                        var clusterId = customData[5];
+                        
+                        // Update modal content
+                        document.getElementById('modalImage').src = imagePath;
+                        document.getElementById('imageInfo').innerHTML = 
+                            `<strong>Sample Index:</strong> ${sampleIdx}<br>
+                            <strong>True Class:</strong> ${trueClass}<br>
+                            <strong>Predicted Class:</strong> ${predClass}<br>
+                            <strong>Confidence:</strong> ${confidence.toFixed(3)}<br>
+                            <strong>Cluster ID:</strong> ${clusterId}<br>
+                            <strong>File:</strong> ${imagePath.split('/').pop()}`;
+                        
+                        // Show modal
+                        document.getElementById('imageModal').style.display = 'block';
+                    }
+                });
+                
+                // Close modal function
+                function closeModal() {
+                    document.getElementById('imageModal').style.display = 'none';
+                }
+                
+                // Close modal when clicking outside
+                window.onclick = function(event) {
+                    var modal = document.getElementById('imageModal');
+                    if (event.target == modal) {
+                        modal.style.display = 'none';
+                    }
+                }
+            </script>
+        </body>
+        </html>
+        

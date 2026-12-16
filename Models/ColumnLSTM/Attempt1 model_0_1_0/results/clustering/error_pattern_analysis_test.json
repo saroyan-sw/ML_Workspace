@@ -1,0 +1,235 @@
+{
+  "0": {
+    "error_patterns": {
+      "Car -> Human": 1,
+      "Human -> Car": 2
+    },
+    "confidence_stats": {
+      "mean": "0.8546793",
+      "std": "0.15504442",
+      "min": "0.6387077",
+      "max": "0.9954579",
+      "median": "0.9298722"
+    },
+    "true_class_distribution": {
+      "Car": 1,
+      "Human": 2
+    },
+    "pred_class_distribution": {
+      "Human": 1,
+      "Car": 2
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      2
+    ],
+    "cluster_size": 3
+  },
+  "1": {
+    "error_patterns": {
+      "Human -> Car": 6,
+      "Car -> Human": 3
+    },
+    "confidence_stats": {
+      "mean": "0.8647439",
+      "std": "0.11128817",
+      "min": "0.65168864",
+      "max": "0.99204844",
+      "median": "0.9150359"
+    },
+    "true_class_distribution": {
+      "Human": 6,
+      "Car": 3
+    },
+    "pred_class_distribution": {
+      "Car": 6,
+      "Human": 3
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      6
+    ],
+    "cluster_size": 9
+  },
+  "2": {
+    "error_patterns": {
+      "Car -> Human": 2,
+      "Human -> Car": 2
+    },
+    "confidence_stats": {
+      "mean": "0.75418735",
+      "std": "0.23383777",
+      "min": "0.5090988",
+      "max": "0.99430335",
+      "median": "0.7566736"
+    },
+    "true_class_distribution": {
+      "Car": 2,
+      "Human": 2
+    },
+    "pred_class_distribution": {
+      "Human": 2,
+      "Car": 2
+    },
+    "dominant_error_pattern": [
+      "Car -> Human",
+      2
+    ],
+    "cluster_size": 4
+  },
+  "3": {
+    "error_patterns": {
+      "Human -> Car": 6,
+      "Car -> Human": 5
+    },
+    "confidence_stats": {
+      "mean": "0.80000114",
+      "std": "0.151601",
+      "min": "0.5270839",
+      "max": "0.9966487",
+      "median": "0.85275453"
+    },
+    "true_class_distribution": {
+      "Human": 6,
+      "Car": 5
+    },
+    "pred_class_distribution": {
+      "Car": 6,
+      "Human": 5
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      6
+    ],
+    "cluster_size": 11
+  },
+  "4": {
+    "error_patterns": {
+      "Human -> Car": 3,
+      "Noice -> Car": 1,
+      "Car -> Human": 1
+    },
+    "confidence_stats": {
+      "mean": "0.90489674",
+      "std": "0.078440405",
+      "min": "0.80689126",
+      "max": "0.99915445",
+      "median": "0.8848636"
+    },
+    "true_class_distribution": {
+      "Human": 3,
+      "Noice": 1,
+      "Car": 1
+    },
+    "pred_class_distribution": {
+      "Car": 4,
+      "Human": 1
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      3
+    ],
+    "cluster_size": 5
+  },
+  "5": {
+    "error_patterns": {
+      "Car -> Human": 2,
+      "Human -> Car": 1
+    },
+    "confidence_stats": {
+      "mean": "0.81934315",
+      "std": "0.20594947",
+      "min": "0.5294871",
+      "max": "0.9889769",
+      "median": "0.9395655"
+    },
+    "true_class_distribution": {
+      "Car": 2,
+      "Human": 1
+    },
+    "pred_class_distribution": {
+      "Human": 2,
+      "Car": 1
+    },
+    "dominant_error_pattern": [
+      "Car -> Human",
+      2
+    ],
+    "cluster_size": 3
+  },
+  "6": {
+    "error_patterns": {
+      "Human -> Car": 4,
+      "Car -> Human": 1
+    },
+    "confidence_stats": {
+      "mean": "0.859811",
+      "std": "0.161912",
+      "min": "0.6146417",
+      "max": "0.9959698",
+      "median": "0.98167175"
+    },
+    "true_class_distribution": {
+      "Human": 4,
+      "Car": 1
+    },
+    "pred_class_distribution": {
+      "Car": 4,
+      "Human": 1
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      4
+    ],
+    "cluster_size": 5
+  },
+  "7": {
+    "error_patterns": {
+      "Human -> Car": 4,
+      "Car -> Human": 1
+    },
+    "confidence_stats": {
+      "mean": "0.89425516",
+      "std": "0.12650622",
+      "min": "0.6509615",
+      "max": "0.99740124",
+      "median": "0.9254171"
+    },
+    "true_class_distribution": {
+      "Human": 4,
+      "Car": 1
+    },
+    "pred_class_distribution": {
+      "Car": 4,
+      "Human": 1
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      4
+    ],
+    "cluster_size": 5
+  },
+  "8": {
+    "error_patterns": {
+      "Human -> Car": 5
+    },
+    "confidence_stats": {
+      "mean": "0.866614",
+      "std": "0.1306259",
+      "min": "0.6315222",
+      "max": "0.9918507",
+      "median": "0.88279283"
+    },
+    "true_class_distribution": {
+      "Human": 5
+    },
+    "pred_class_distribution": {
+      "Car": 5
+    },
+    "dominant_error_pattern": [
+      "Human -> Car",
+      5
+    ],
+    "cluster_size": 5
+  }
+}

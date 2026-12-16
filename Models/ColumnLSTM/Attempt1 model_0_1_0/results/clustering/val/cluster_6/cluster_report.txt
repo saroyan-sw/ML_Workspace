@@ -1,0 +1,28 @@
+=== CLUSTER 6 ANALYSIS REPORT
+Generated: 2025-07-30 13:37:04
+
+== BASIC STATISTICS ==
+Cluster Size: 7 samples
+Average Confidence: 0.658
+Confidence Range: 0.530 - 0.888
+
+== ERROR PATERNS ==
+Dominant Error Pattern: Car -> Human (7 samples)
+All Error Patterns:
+  Car -> Human: 7 samples (100.0%)
+
+== CLASS DISTRIBUTIONS ==
+True Class Distribution:
+  Car: 7 samples (100.0%)
+Predicted Class Distribution:
+  Human: 7 samples (100.0%)
+
+== CONFIDENCE STATISTICS ==
+Mean: 0.658
+Std Dev: 0.123
+Median: 0.637
+Q25: 0.555
+Q75: 0.722
+
+== RECOMMENDATIONS ==
+- Single error pattern - systematic misclassification detected

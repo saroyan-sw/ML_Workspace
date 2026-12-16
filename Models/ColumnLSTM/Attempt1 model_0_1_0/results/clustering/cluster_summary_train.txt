@@ -1,0 +1,21 @@
+=== Clustering Summary for train ===
+Method: kmeans
+Clusters found: 2
+Total samples: 50
+Silhouette Score: 0.008
+
+=== Cluster Details ===
+
+Cluster 0:
+  Size: 20 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.754
+  Dominant error: Human -> Car (14 samples)
+  Confidence range: 0.519 - 0.999
+
+Cluster 1:
+  Size: 30 samples
+  Error pattern: Human -> Car
+  Average confidence: 0.756
+  Dominant error: Human -> Car (20 samples)
+  Confidence range: 0.516 - 0.987
